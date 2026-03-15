@@ -1,0 +1,11 @@
+@import url('global.css');
+@import url('components/post.css');
+@import url('components/input.css');
+@import url('components/button.css');
+@import url('components/navs.css');
+
+
+#share{
+    background-color: transparent;
+    border: 0;
+}

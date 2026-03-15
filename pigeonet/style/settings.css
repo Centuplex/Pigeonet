@@ -1,0 +1,55 @@
+@import url('global.css');
+@import url('components/input.css');
+@import url('components/navs.css');
+@import url('components/post.css');
+@import url('components/button.css');
+
+.settings{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.picture{
+    width:150px; 
+    height: 150px; 
+    border-radius: 50%; 
+    object-fit: cover;
+}
+
+
+#cropper-container{
+    display: none;
+    justify-content: center;
+}
+
+.image-cropper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 90%;
+    height: 55%;
+    top: 45%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    
+    
+}
+
+.cropper-container .button{
+    position: fixed;
+    top: 65% !important;
+}
+
+.preview-image{
+    display: block;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.logout{
+    color: var(--primary);
+}

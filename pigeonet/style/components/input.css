@@ -1,0 +1,69 @@
+@import url('../global.css');
+
+
+.user-input {
+	position: relative;
+}
+
+.user-input .inputText{
+    font-size: 18px;
+	width: max-content;
+	outline: none;
+	border:none;
+	border-bottom: 1px solid #3a3a3a;
+	background-color: transparent;
+ 	box-shadow: none !important;
+}
+
+.user-input .inputText:focus{
+	border-color: var(--primary);
+	border-width: medium medium 2px;
+}
+.user-input .floating-label {
+	position: absolute;
+	pointer-events: none;
+	top: 20px;
+	left: 2px;
+	transition: 0.2s ease all;
+}
+
+.user-input input:focus ~ .floating-label,
+.user-input input:not(:focus):valid ~ .floating-label{
+	top: 0px;
+	left: 0px;
+	font-size: 13px;
+	opacity: 1;
+}
+
+
+
+.user-input-area {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.user-input-area .inputArea{
+	width: 90%;
+    font-size: 18px;
+	font-family: 'Heebo', sans-serif;
+	background-color: transparent;
+	outline: none;
+	border:none;
+	border-bottom: 1px solid #3a3a3a;
+ 	box-shadow: none !important;
+}
+
+.user-input-area .inputArea:focus{
+	border-color: var(--primary);
+	border-width: medium medium 2px;
+}
+
+textarea {
+	background-color: transparent;
+	resize: none;
+}
+
+form{
+	width: 100%;
+}

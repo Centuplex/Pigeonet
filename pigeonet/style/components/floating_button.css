@@ -1,0 +1,21 @@
+@import url('global.css');
+
+.float{
+	position:fixed;
+	width:60px;
+	height:60px;
+    bottom: 75px;
+    right: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	background-color:var(--primary);
+	color:#FFF;
+	border-radius:50px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+	z-index: 2;
+}
+
+.my-float{
+	margin-top:22px;
+}

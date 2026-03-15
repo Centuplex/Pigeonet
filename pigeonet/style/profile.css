@@ -1,0 +1,95 @@
+@import url('global.css');
+@import url('components/navs.css');
+@import url('components/post.css');
+@import url('components/button.css');
+
+
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+.master-container{
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row-reverse;
+    align-items: center;
+    width: 90%;
+}
+
+.details-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 65%;
+}
+
+.username-p {
+    margin-top: 15px;
+    width: 100%;
+    display: flex;
+    font-size: 18px;
+}
+
+.name-p {
+    padding-top: 35px;
+    width: 100%;
+    font-size: 23px;
+}
+
+
+.edit-btn{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.premium{
+    width: 25px;
+}
+
+
+
+.profile-picture{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.premium{
+    text-align: center;
+}
+
+
+.followers{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
+
+.icon{
+    margin-right: 10px;
+}
+
+.resprise{
+    font-size: 12px !important;
+}
+
+
+.disabled{
+    font-size: 12px !important;
+    padding-left: 25px !important;
+    padding-right: 25px !important;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+    color: rgb(41, 41, 41) !important;
+    border-style: solid !important;
+    border-width: 1px !important;
+    border-radius: 20px !important;
+    border-color: var(--primary) !important;
+    background: var(--bg) !important;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px !important;
+}

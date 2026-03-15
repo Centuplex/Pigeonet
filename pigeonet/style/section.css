@@ -1,0 +1,112 @@
+@import url('global.css');
+@import url('components/navs.css');
+@import url('components/post.css');
+@import url('components/floating_button.css');
+
+@import url('components/button.css');
+
+
+
+.sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    background-color: var(--bg);
+    overflow-x: hidden;
+    padding-top: 60px;
+    transition: 0.2s;
+}
+
+
+.sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+}
+
+
+.sidenav a:hover {
+    color: #020202;
+}
+
+
+
+.sidenav .closebtn {
+    margin-top: 50px;
+    color: #020202;
+    position: absolute;
+    top: 0;
+    left: 25px;
+    font-size: 36px;
+    margin-right: 50px;
+}
+
+.new-post-text{
+    background-color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    width: 100%;
+    font-size: 16px;
+    margin-top: 10px;
+    outline: none;
+    border: 0px;
+    resize: none;
+}
+
+.new-post-text:focus{
+    outline: none;
+}
+
+.operation{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    font-size: 18px;
+}
+
+.operation .selected{
+    color: var(--primary);
+}
+
+.operation .unselected{
+    color: #a5a5a5;
+}
+
+
+.commands-container{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+.topic{
+    text-align: center;
+    cursor: pointer;
+    font-size: 18px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: white;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 20px;
+    border-color: var(--primary);
+    background: var(--primary);
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    margin-left: 25px;
+    transition: 0.2s;
+    text-decoration: none !important;
+}
+
+.topic:focus{
+    outline: 0;
+}
+
+.topic option{
+    text-align: center;
+}

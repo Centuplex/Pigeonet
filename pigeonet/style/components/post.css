@@ -1,0 +1,82 @@
+@import url('../global.css');
+
+.post-container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.post{
+    padding: 15px;
+    background-color: var(--secondary);
+    width: 85%;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    background-color: #fff;
+}
+
+.topinfo{
+    display: flex;
+    align-items: center;
+}
+
+.pic{
+    width: 30px !important;
+    height: 30px !important;
+    object-fit: cover !important;
+    border-radius: 50%;
+}
+
+
+.username{
+    color: var(--text);
+    float: left;
+    font-weight: bold;
+    font-size: 16px;
+    padding-left: 10px;
+}
+
+a{
+    color: var(--text);
+    font-weight: bold;
+    text-decoration: none !important;
+    cursor: pointer;
+}
+
+.distance{
+    color: rgb(175, 175, 175);
+    flex: 1; 
+    text-align: right; 
+    white-space: nowrap;
+}
+
+.text{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    white-space: pre-wrap;
+    white-space: -moz-pre-wrap;
+    white-space: -pre-wrap;
+    white-space: -o-pre-wrap;
+    word-wrap: break-word; 
+}
+
+.premium{
+    width: 20px;
+}
+
+
+#share{
+    background-color: transparent;
+    border: none;
+}
+
+.comment-icon{
+    margin-right: 5px;
+}
+
+.comment-container{
+    display: flex;
+    width: fit-content;
+    background-color: red;
+}

@@ -1,0 +1,44 @@
+@import url('global.css');
+@import url('components/navs.css');
+@import url('components/input.css');
+@import url('components/post.css');
+
+
+
+.profiles{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    width: 90%;
+}
+
+.search {
+    width: 70%;
+    font-size: 15px;
+    padding: 10px;
+    background-color: transparent;
+    border-bottom-left-radius: 15px;
+    border-top-left-radius: 15px;
+    border: 2px var(--primary) solid;
+}
+
+.search:focus {
+    outline: none;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    background-color: var(--primary);
+    padding: 10px;
+    border-bottom-right-radius: 15px;
+    border-top-right-radius: 15px;
+}
